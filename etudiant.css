@@ -1,0 +1,228 @@
+                       /*root*/
+                       
+                       .general {
+                           margin: 0;
+                           padding: 0;
+                           box-sizing: bordex-box;
+                           font-family: "Poppins", sans-serif;
+                       }
+                       
+                       body {
+                           display: flex;
+                           min-height: 100vh;
+                           background: #f4f6f9;
+                           color: #333;
+                           flex-direction: column;
+                           margin: 0;
+                           padding: 0;
+                           height: 100%;
+                       }
+                       
+                       .sidebar {
+                           background: #0d47a1;
+                           color: #fff;
+                           padding: 1.5rem;
+                           width: 230px;
+                           position: fixed;
+                           top: 0;
+                           left: 0;
+                           height: 100%;
+                           display: flex;
+                           flex-direction: column;
+                           justify-content: flex-start;
+                           gap: 2rem;
+                           padding-top: 50px;
+                       }
+                       
+                       .sidebar h2 {
+                           text-align: center;
+                           font-size: 1.3rem;
+                       }
+                       
+                       .sidebar nav {
+                           display: flex;
+                           flex-direction: column;
+                           gap: 1rem;
+                       }
+                       
+                       .sidebar a {
+                           color: #fff;
+                           text-decoration: none;
+                           padding: 0.6rem 1rem;
+                           border-radius: 8px;
+                           transition: 0.3s;
+                       }
+                       
+                       .sidebar a:hover,
+                       .sidebar a:active {
+                           background: #1565c0;
+                       }
+                       
+                       .content {
+                           margin-left: 250px;
+                           padding: 2rem;
+                           flex: 1;
+                       }
+                       
+                       .fixed-nav {
+                           position: fixed;
+                           top: 0;
+                           left: 0;
+                           width: 100%;
+                           background: linear-gradient(90deg, #002f6c, #0056b3);
+                           padding: 12px 0;
+                           text-align: center;
+                           z-index: 100;
+                           overflow: hidden;
+                           height: 25px;
+                           align-items: center;
+                           justify-content: center;
+                       }
+                       
+                       .marquee {
+                           width: 100%;
+                           overflow: hidden;
+                           white-space: nowrap;
+                           box-sizing: border-box;
+                           color: #fff;
+                           padding: 10px 0;
+                           font-size: 16px;
+                           font-weight: bold;
+                           text-align: center;
+                           animation: marquee 10s linear infinite alternate;
+                       }
+                       /* Animation du défilement*/
+                       
+                       @keyframes marquee {
+                           0% {
+                               transform: translateX(-100%);
+                           }
+                           50% {
+                               transform: translateX(0%);
+                           }
+                           100% {
+                               transform: translateX(100%);
+                           }
+                       }
+                       
+                       header {
+                           display: flex;
+                           align-items: center;
+                           margin-bottom: 2rem;
+                           flex-wrap: wrap;
+                           justify-content: space-between;
+                           padding-top: 50px;
+                       }
+                       
+                       .student-info {
+                           display: flex;
+                           align-items: center;
+                           gap: 5px;
+                           margin-left: 40px;
+                       }
+                       
+                       .student-info img {
+                           width: 50px;
+                           height: 50px;
+                           border-radius: 50%;
+                       }
+                       
+                       .progression {
+                           display: flex;
+                           gap: 2rem;
+                           flex-wrap: wrap;
+                           margin-bottom: 2rem;
+                       }
+                       
+                       .circle {
+                           background: #fff;
+                           border-radius: 12px;
+                           padding: 2rem;
+                           text-align: center;
+                           box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+                           flex: 1;
+                           min-width: 220px;
+                       }
+                       
+                       .circle h2 {
+                           color: #ff9800;
+                           font-size: 2.5rem;
+                       }
+                       
+                       .chart {
+                           background: #fff;
+                           border-radius: 12px;
+                           padding: 1.5rem;
+                           flex: 2;
+                           min-width: 300px;
+                           box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+                       }
+                       
+                       .chart img {
+                           width: 50%;
+                           border-radius: 8px;
+                           margin-top: 0.5rem;
+                       }
+                       
+                       .planning {
+                           background: #fff;
+                           border-radius: 12px;
+                           padding: 1.5rem;
+                           box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+                       }
+                       
+                       .planning h2 {
+                           margin-bottom: 1rem;
+                       }
+                       
+                       .planning ul {
+                           list-style-type: none;
+                       }
+                       
+                       .planning li {
+                           padding: 0.8rem;
+                           border-bottom: 1px solid#ddd;
+                           display: flex;
+                           justify-content: space-between;
+                       }
+                       
+                       footer {
+                           background: #263238;
+                           color: #fff;
+                           padding: 1rem 2rem;
+                           display: flex;
+                           justify-content: space-between;
+                           align-items: center;
+                           flex-wrap: wrap;
+                           margin-top: auto;
+                           position: relative;
+                           z-index: 10;
+                       }
+                       
+                       .footer div {
+                           text-align: center;
+                           font-size: 14px;
+                       }
+                       
+                       footer a {
+                           color: #fff;
+                           text-decoration: none;
+                           margin-right: 1rem;
+                       }
+                       
+                       @media (max-width:900px) {
+                           .sidebar {
+                               position: relative;
+                               width: 100%;
+                               flex-direction: row;
+                               justify-content: space-around;
+                               height: auto;
+                           }
+                           .content {
+                               margin-left: 0;
+                               padding: 1.5rem;
+                           }
+                           .progression {
+                               flex-direction: column;
+                           }
+                       }

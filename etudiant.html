@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoichi academie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="etudiant.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <h2>Yoichi Académie</h2>
+        <nav>
+            <a href="" class="active">Notes & Bulletins</a>
+            <a href="" class="active">Emploi du temps</a>
+            <a href="" class="active">Activités extrascolaires</a>
+            <a href="" class="active">Messagerie</a>
+            <a href="" class="active">Ressources</a>
+
+        </nav>
+
+    </aside>
+    <main class="content">
+        <nav class="fixed-nav">
+            <div class="marquee">
+                <span>Bienvenue dans votre espace étudiant</span>
+            </div>
+        </nav>
+        <header>
+            <h1>Notes & Progression</h1>
+            <div class="student-info">
+                <img src="avatar-1.jpg" alt="Etudiant">
+                <span>Beethoven GATES</span>
+            </div>
+        </header>
+
+        <section class="progression">
+            <div class="circle">
+                <h2>75%</h2>
+                <p>Moyenne Générale</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure aut assumenda earum consectetur sed?</p>
+            </div>
+            <div class="chart">
+                <h3>Progression globale </h3>
+                <img src="chart.jpg" alt="graphique de rogression">
+            </div>
+        </section>
+
+        <section class="planning">
+            <h2>Emploi du temps </h2>
+            <ul>
+                <li>
+                    <span>
+                        Algèbres & Géométrie
+                    </span>-
+                    <strong>Terminé</strong>
+
+                </li>
+                <li>
+                    <span>
+                       Langues & Hstoires
+                    </span>-
+                    <strong>En cours</strong>
+
+                </li>
+                <li>
+                    <span>
+                       Programmation & Modélisation
+                    </span>-
+                    <strong>À venir</strong>
+
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <div class="links">
+            <a href="">Conctact</a>
+            <a href="">FAQ</a>
+        </div>
+        <div>
+            <p>&copy;
+                <span id="year"></span> Yoichi Académie - Tous droits réservés.
+            </p>
+
+        </div>
+        <div class="socials">
+            <a href="#">
+                <i class="fa-brands fa-square-facebook"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
+
+</html>

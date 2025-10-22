@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoichi academie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <section class="carousel-container">
+        <div class="carousel-slide fade">
+            <img src="illustration.jpg" alt="">
+            <div class="caption">Apprendre, Progresser et Réussir avec Yoichi Académie</div>
+        </div>
+
+        <div class="carousel-slide fade">
+            <img src="illustration.jpg" alt="">
+            <div class="caption">Explorer le monde du numérique et de l'innovation</div>
+        </div>
+
+        <div class="carousel-slide fade">
+            <img src="illustration.jpg" alt="">
+            <div class="caption">Un environnement d'apprentissage collaboratif et inspirant</div>
+        </div>
+
+        <!-- Flèches -->
+        <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+        <a class="next" onclick="changeSlide(1)">&#10095;</a>
+
+        <!-- Boutons -->
+        <div class="buttons">
+            <button class="btn-primary">S'inscrire</button>
+            <button class="btn-secondary" onclick="window.location.href='connexion.html'">Connexion</button>
+        </div>
+    </section>
+
+
+
+    <main class="main-section">
+        <div class="cards">
+            <div class="card">
+                <i class="">
+                    <p>Notes</p>
+                    <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. ?</span>
+                </i>
+            </div>
+            <div class="card">
+                <i class="">
+                    <p>Messagerie</p>
+                    <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. ?</span>
+                </i>
+            </div>
+            <div class="card">
+                <i class="">
+                    <p>Ressources</p>
+                    <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. ?</span>
+                </i>
+            </div>
+        </div>
+        <section class="temoignages">
+            <div class="temoin">
+                <img src="avatar-1.jpg" alt="photo étudiant">
+
+                <div>
+                    <h3>Jean Bates</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, sed eos iste repellat voluptatem animi fugiat. Dolores quibusdam dolore beatae. Repudiandae tempora error cupiditate eum excepturi. Ullam dignissimos eveniet rem.</p>
+                </div>
+            </div>
+            <div class="temoin">
+                <img src="avatar2.jpg" alt="photo étudiant">
+
+                <div>
+                    <h3>Jeanne da-costa</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, sed eos iste repellat voluptatem animi fugiat. Dolores quibusdam dolore beatae. Repudiandae tempora error cupiditate eum excepturi. Ullam dignissimos eveniet rem.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <div class="links">
+            <a href="">Conctact</a>
+            <a href="">FAQ</a>
+        </div>
+        <div>
+            <p>&copy;
+                <span id="year"></span> Yoichi Académie - Tous droits réservés.
+            </p>
+
+        </div>
+        <div class="socials">
+            <a href="#">
+                <i class="fa-brands fa-square-facebook"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let slides = document.getElementsByClassName("carousel-slide");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 5000); // change toutes les 5 secondes
+        }
+
+        function changeSlide(n) {
+            slideIndex += n - 1;
+            showSlides();
+        }
+    </script>
+
+
+</body>
+
+</html>
+
+</html>

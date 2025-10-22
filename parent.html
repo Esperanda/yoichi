@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoichi academie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="parent.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <h2>Yoichi Académie</h2>
+        <nav>
+            <a href="" class="active">Notes </a>
+            <a href="" class="active">Annonces</a>
+            <a href="" class="active">Présences</a>
+            <a href="" class="active">Messagerie</a>
+
+        </nav>
+
+    </aside>
+    <main class="content">
+        <nav class="fixed-nav">
+            <div class="marquee">
+                <span>Bienvenue dans votre espace de suivi. Consultez les notes, la présence et les annonces de votre enfant.</span>
+            </div>
+        </nav>
+        <header>
+            <h1>Suivre mon enfant</h1>
+            <div class="parent-info">
+                <img src="avatar-1.jpg" alt="admin">
+                <span>M.Faucon</span>
+            </div>
+        </header>
+        <section class="dashboard-container">
+            <div class="card child-info">
+                <h3>Informations de l'enfant</h3>
+                <p><strong>Nom : </strong>Faucon</p>
+                <p><strong>Prenom : </strong>JEAN</p>
+                <p><strong>Classe : </strong>2nde S</p>
+                <p><strong>Professeur Principal :</strong> M.Cassanova</p>
+            </div>
+
+        </section>
+        <section class="table-section">
+            <h3>Dernières Notes</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Matières</th>
+                        <th>Notes</th>
+                        <th>Appreciations</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mathématiques</td>
+                        <td>17/20</td>
+                        <td>Excellent travail</td>
+                    </tr>
+                    <tr>
+                        <td>Informatique</td>
+                        <td>15/20</td>
+                        <td>Bon niveau</td>
+                    </tr>
+                    <tr>
+                        <td>Programmation</td>
+                        <td>14/20</td>
+                        <td>Ecourageant</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="card-presence">
+            <h3>Présence</h3>
+            <ul>
+                <li><span class="dot present"></span>10 Octobre: Présent</li>
+                <li><span class="dot absent"></span>11 Octobre: Absent(maladie)</li>
+                <li><span class="dot present"></span>12 Octobre: Présent</li>
+            </ul>
+        </section>
+        <section class="annonces">
+            <h3>Annonces Importantes</h3>
+            <div class="annonces-items">
+                <div class="item">
+                    <p>Réunion Parents-administration : 18 Octobre à 9h</p>
+
+                </div>
+                <div class="item">
+                    <p>Evaluation trimestrielle : du 20 au 25 Octobre</p>
+
+                </div>
+                <div class="item">
+                    <p>Journée culturelle : 30 Octobre</p>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="links">
+            <a href="">Conctact</a>
+            <a href="">FAQ</a>
+        </div>
+        <div>
+            <p>&copy;
+                <span id="year"></span> Yoichi Académie - Tous droits réservés.
+            </p>
+
+        </div>
+        <div class="socials">
+            <a href="#">
+                <i class="fa-brands fa-square-facebook"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+
+</body>
+
+</html>

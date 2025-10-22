@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoichi academie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <h2>Yoichi Académie</h2>
+        <nav>
+            <a href="" class="active">Notes </a>
+            <a href="" class="active">Annonces</a>
+            <a href="" class="active">Etudiants</a>
+            <a href="" class="active">Messagerie</a>
+            <a href="" class="active">Statistiques</a>
+
+        </nav>
+
+    </aside>
+    <main class="content">
+        <nav class="fixed-nav">
+            <div class="marquee">
+                <span>Cher(e) Enseignant(e) bienvenue dans votre espace</span>
+            </div>
+        </nav>
+        <header>
+            <h1>Gestion des Etudiants</h1>
+            <div class="admin-info">
+                <img src="avatar-1.jpg" alt="admin">
+                <span>M.Cassanova</span>
+            </div>
+        </header>
+        <section class="table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nom & Prenoms</th>
+                        <th>Classe</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>JEAN faucon</td>
+                        <td>2nde S</td>
+                        <td><button class="edit">Modifier</button></td>
+                    </tr>
+                    <tr>
+                        <td>JEANNE dupont</td>
+                        <td>1ère D</td>
+                        <td><button class="edit">Modifier</button></td>
+                    </tr>
+                    <tr>
+                        <td>LEON faucon</td>
+                        <td>Tle C</td>
+                        <td><button class="edit">Modifier</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="annonces">
+            <h2>Annonces </h2>
+            <div class="annonces-items">
+                <div class="item">
+                    <p>Contôle Continu de Maths demain</p>
+                    <button class="publish">Publier</button>
+                </div>
+                <div class="item">
+                    <p>Absence justifiée - 05/04/25</p>
+                    <button class="save">Enregistrer</button>
+                </div>
+            </div>
+        </section>
+        <section class="stats">
+            <h2>Statistiques globales</h2>
+            <div class="charts">
+                <div class="chart">
+                    <h3>Taux de Réussite</h3>
+                    <img src="chart.jpg" alt="graphique de Réussite">
+                </div>
+                <div class="chart">
+                    <h3>Présence Moyenne</h3>
+
+                    <img src="chart.jpg" alt="graphique de Présence">
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="links">
+            <a href="">Conctact</a>
+            <a href="">FAQ</a>
+        </div>
+        <div>
+            <p>&copy;
+                <span id="year"></span> Yoichi Académie - Tous droits réservés.
+            </p>
+
+        </div>
+        <div class="socials">
+            <a href="#">
+                <i class="fa-brands fa-square-facebook"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
